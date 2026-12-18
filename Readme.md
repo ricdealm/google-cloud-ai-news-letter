@@ -12,7 +12,8 @@ O projeto foi estruturado para suportar publicação contínua em formato Markdo
 
 ```
 google-cloud-ai-news-letter/
-├── novidades_google_ai_14-12-2026.md  # Edição de 14/12/2026 (09 a 14/dez/2026) - 11 itens (Mais recente)
+├── novidades_google_ai_18-12-2026.md  # Edição de 18/12/2026 (15 a 18/dez/2026) - 13 itens (Mais recente)
+├── novidades_google_ai_14-12-2026.md  # Edição de 14/12/2026 (09 a 14/dez/2026) - 11 itens
 ├── novidades_google_ai_08-12-2026.md  # Edição de 08/12/2026 (01 a 08/dez/2026) - 16 itens
 ├── novidades_google_ai_30-11-2026.md  # Edição de 30/11/2026 (22 a 30/nov/2026) - 6 itens
 ├── novidades_google_ai_21-11-2026.md  # Edição de 21/11/2026 (10 a 21/nov/2026) - 34 itens
@@ -29,7 +30,7 @@ google-cloud-ai-news-letter/
 ├── novidades_google_ai_01-08-2026.md  # Edição de 01/08/2026 (21 a 31/jul/2026) - 16 itens
 ├── novidades_google_ai_20-07-2026.md  # Edição de 20/07/2026 (02 a 20/jul/2026) - 11 itens
 ├── novidades_google_ai_01-07-2026.md  # Edição de 01/07/2026 (16 a 30/jun/2026) - 22 itens
-├── wiki_preview.html                  # Visualizador interativo em layout Wiki com filtros por semana e categoria (258 novidades)
+├── wiki_preview.html                  # Visualizador interativo em layout Wiki com filtros por semana e categoria (271 novidades)
 └── Readme.md                          # Este documento (arquitetura, funcionalidades e histórico de edições)
 ```
 
@@ -37,23 +38,23 @@ google-cloud-ai-news-letter/
 
 ## 📦 Acervo e Funcionalidades (`wiki_preview.html` & Edições `.md`)
 
-1. **Cobertura Temporal por Semana (17 Edições Catalogadas):**
-   - **Acervo Completo:** **258 lançamentos** documentados entre 01/07/2026 e 14/12/2026.
-   - **Filtro Rápido no Topo e Dropdown (`wiki_preview.html`):** Seleção direta entre qualquer uma das 17 semanas (01/07/2026 até 14/12/2026) e busca combinada.
+1. **Cobertura Temporal por Semana (18 Edições Catalogadas):**
+   - **Acervo Completo:** **271 lançamentos** documentados entre 01/07/2026 e 18/12/2026.
+   - **Filtro Rápido no Topo e Dropdown (`wiki_preview.html`):** Seleção direta entre qualquer uma das 18 semanas (01/07/2026 até 18/12/2026) e busca combinada.
    - **Sidebar com Navegação e Contadores:** Menu lateral esquerdo com links âncora e contagem individual de novidades por edição.
 
-2. **Distribuição por Categorias Técnicas (258 lançamentos no acervo):**
-   - 🧠 **Modelos de IA (78 lançamentos):** Gemini Transcribe 1 e Transcribe Live 1 em GA (pt-BR nativo, até 8h batch / streaming Live API), Modelos OpenAI no Gemini Platform e GPT-6.3 Astra (Limited GA com faturamento em BRL), Provisioned Throughput com Context Caching Durável (GA), Verify AI API para detecção de conteúdo sintético e C2PA (Allowlisted GA), Nano Banana 3, Agentic Video Processing (GA), Gemini 3.8 Flash Supervised Fine-Tuning (GA), Gemini 4 Neon, Hydrogen, Carbon e Argon, Gemini Omni 1.2 Flash (GA), Gemini Decisions API, AlphaGenome 2 e Claude Fable/Mythos 5.2.
-   - 🛠️ **Plataforma de Agentes, Dados & Infra (82 lançamentos):** Avaliação de Agentes em Sandboxes Harbor (Public Preview), Google Cloud Managed Lustre no GKE para Treinamento de IA e Cache KV Distribuído (GA, até 10 TB/s), BigQuery AI Semantic Reranking nativo em SQL (`AI.SEARCH` com `rerank => TRUE` e `AI.RANK` em GA), ALB como Agent Gateway (Preview), Agent Learning Platform (Private Preview), Neo4j Agent Knowledge Graphs, CodeMender v0.25.0/v0.26.0, BigQuery Document Intelligence (`AI.PARSE_DOCUMENT`, `AI.CHUNK_DOCUMENT`, `AI.AGG()`), Google Antigravity Enterprise Orchestrator e `/swarm` (GA), Protocolo A2UI 1.0 (GA) e AlloyDB Express.
-   - 🛡️ **Segurança & Governança (21 lançamentos):** Enterprise Frontier Safeguards (EFS) para modelos Claude (ZDR gerenciado pelo cliente com CMEK e SIEM em Private Preview), End-User Safety Identifier Labels (`safety_identifier` em GA), Governança Semântica Cross-Project Hub-and-Spoke (`AGENT_MANAGEMENT`), Gemini 4 Hydrogen no CodeMender, Controle de Disponibilidade de Modelos por Política de Localização de Recursos, Ambient Quality Agent (AQuA), Antigravity Enterprise Gateway (GA), Model Armor e VPC Service Controls.
-   - 📱 **Gemini Enterprise App & Conectores (61 lançamentos):** Workflow Builder com criação e adição de Skills em etapas de agentes, Conector Microsoft 365 Data Store com 37 novas ações automatizadas em GA (Excel, SharePoint, Outlook, To Do e Teams Shifts), Google Antigravity Enterprise com Pre-Login MDM (`admin_settings.json`) e Plugin Oficial do Looker em GA, Gemini Nano Banana 3 no App e Sessões Móveis estendidas de até 90 dias via WIF (GA), Conectores Corporativos em GA (Gusto, Datadog, Mermaid Chart, Notion, Syntheia, Canvas LMS, Apollo.io, Mailchimp, Semrush), Workspace MCP Servers & CLI (GA), Canvas para Web Apps interativas (GA) e Google Labs Stitch.
+2. **Distribuição por Categorias Técnicas (271 lançamentos no acervo):**
+   - 🧠 **Modelos de IA (83 lançamentos):** Gemini Helium em GA (`gemini-helium` para alta volumetria e subagentes paralelos), Gemini Titanium e Fairwind Beacon para defesa cibernética de fronteira, Gemini Decision 2 e Decisions API (Preview, 0 tokens de saída), Gemini Embedding 2 com Provisioned Throughput (GA), Gemini 4 Live Translate, Gemini Robotics ER 2 Streaming, Meta Muse Ember 1.1, Claude Fable 5.2 e xAI Grok 4.20 (MaaS), Gemini Transcribe 1 e Live 1 (GA em pt-BR), Modelos OpenAI e GPT-6.3 Astra (Limited GA), Nano Banana 3, Gemini 4 Neon, Hydrogen, Carbon e Argon.
+   - 🛠️ **Plataforma de Agentes, Dados & Infra (88 lançamentos):** GKE Agent Substrate e pilha open-source `env-rl` (1M de sandboxes RL em 28s), Otimização de RL no GKE com aceleração de 2,7x nas mesmas GPUs H100, Modelo Semântico Unificado (BigQuery + Looker) com validação pré-execução de ações transacionais, Agentes Geoespaciais no BigQuery com ADK Skills e Google Maps Platform, Avaliação de Agentes em Sandboxes Harbor, Managed Lustre no GKE (GA), BigQuery AI Semantic Reranking (`AI.SEARCH` / `AI.RANK` em GA), Antigravity Enterprise Orchestrator e `/swarm` (GA), Protocolo A2UI 1.0 (GA) e AlloyDB Express.
+   - 🛡️ **Segurança & Governança (23 lançamentos):** Modo Dry Run individual para Políticas Semânticas (`dryRun: true`) e Data Residency na página de Segurança (GA), CodeMender v0.28.0 (`cm report` interativo em HTML) e atualizações de segurança no Agent Gateway Cross-Cloud, Enterprise Frontier Safeguards (EFS) para modelos Claude (Private Preview), End-User Safety Identifier Labels (`safety_identifier` em GA), Governança Semântica Cross-Project Hub-and-Spoke (`AGENT_MANAGEMENT`), Model Armor e VPC Service Controls.
+   - 📱 **Gemini Enterprise App & Conectores (61 lançamentos):** Gemini Notebook for Business com customizações de formato para áudio, vídeo, slides e relatórios interativos, Conector Wrike Data Store em GA e novos conectores de ação (Lovable em Preview, Airtable, Freshservice e Zoho), Workflow Builder com criação de Skills, Conector Microsoft 365 com 37 novas ações automatizadas (GA), Antigravity Enterprise Pre-Login MDM e Plugin Oficial do Looker (GA), Gemini Nano Banana 3 no App e sessões móveis de até 90 dias (GA).
    - ⚙️ **FinOps & Gestão de Modelos (16 lançamentos):** Painel de Métricas de AI Developer Tools no Gemini Enterprise (GA), Telemetria de Custos por Usuário (User Spend Analytics em Public Preview), Limites de Quota por Usuário Único, Quota Pool Compartilhado e Multiplier Cap no Antigravity Enterprise (GA), Créditos Pré-Pagos para Pay-as-you-go e Excedentes (GA), Cronograma de Transição do Gemini Code Assist e Previsão Orçamentária / Hard Spend Caps.
 
 3. **Busca Textual em Tempo Real:**
    - Pesquisa instantânea inteligente por nome de modelo, tecnologia, autoroute, tag de estágio (GA, Preview, Open Source) ou resumo de negócio.
 
 4. **Painel de Métricas e KPIs Globais:**
-   - **258 novidades** catalogadas no repositório, **120 em GA (Produção)**, **78 lançamentos de modelos de IA** e **17 edições semanais** publicadas.
+   - **271 novidades** catalogadas no repositório, **124 em GA (Produção)**, **83 lançamentos de modelos de IA** e **18 edições semanais** publicadas.
 
 ---
 
@@ -91,6 +92,11 @@ Em seguida, acesse no navegador: [http://localhost:8080/wiki_preview.html](http:
 
 ## 🔄 Histórico de Atualizações
 
+- **18/12/2026 (Edição 18/12/2026 - 13 novos lançamentos e Consolidação de 18 Semanas no `wiki_preview.html`):**
+  - Adição do arquivo `novidades_google_ai_18-12-2026.md` com 13 novidades e atualização do `wiki_preview.html` (totalizando **271 novidades** em **18 semanas** e **124 itens em GA**):
+    - **Modelos de IA, Raciocínio, Tradução, Robótica e Cibersegurança (5 itens):** Gemini Helium em GA (`gemini-helium` para alta volumetria e subagentes paralelos), Gemini Titanium e Fairwind Beacon para defesa cibernética de fronteira, Gemini Decision 2 e Decisions API em Preview (`0 output tokens`), Gemini Embedding 2 com Provisioned Throughput (GA) + Gemini 4 Live Translate + Gemini Omni 1.2 Flash + Robotics ER 2 Streaming, e novos modelos de parceiros no Model Garden (Meta Muse Ember 1.1, Anthropic Claude Fable 5.2 e xAI Grok 4.20);
+    - **Infraestrutura, Segurança e Governança de Agentes (4 itens):** GKE Agent Substrate e pilha open-source `env-rl` (1M de sandboxes de RL em 28s), Modo Dry Run individual para Políticas Semânticas e Data Residency na página de Segurança (GA), CodeMender v0.28.0 (`cm report` interativo) + atualizações de segurança no Agent Gateway Cross-Cloud e Otimização de Aprendizado por Reforço (RL) no GKE com aceleração de 2,7x nas mesmas GPUs H100;
+    - **Dados, BigQuery AI, Looker e Gemini Enterprise App (4 itens):** Modelo Semântico Unificado (BigQuery + Looker) para insights e validação pré-execução de ações transacionais de agentes, Agentes Geoespaciais no BigQuery com ADK Skills e Google Maps Platform, customizações de formato para áudio, vídeo, slides e relatórios interativos no Gemini Notebook for Business e Conector Wrike Data Store em GA + novos conectores de ação (Lovable em Preview, Airtable, Freshservice e Zoho).
 - **14/12/2026 (Edição 14/12/2026 - 11 novos lançamentos e Consolidação de 17 Semanas no `wiki_preview.html`):**
   - Adição do arquivo `novidades_google_ai_14-12-2026.md` com 11 novidades e atualização do `wiki_preview.html` (totalizando **258 novidades** em **17 semanas** e **120 itens em GA**):
     - **Modelos de IA e Raciocínio (4 itens):** Gemini Transcribe 1 e Gemini Transcribe Live 1 em GA com suporte nativo a Português do Brasil (pt-BR), Modelos OpenAI no Gemini Platform e GPT-6.3 Astra (Limited GA com faturamento em BRL), Provisioned Throughput com suporte a Context Caching durável (GA) e Verify AI API para detecção de conteúdo sintético e validação C2PA (Allowlisted GA);

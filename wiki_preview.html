@@ -42,7 +42,7 @@
           <input 
             type="text" 
             id="searchInput" 
-            placeholder="Buscar entre 258 novidades (ex: Neon, Hydrogen, Carbon, Argon, ADK)..." 
+            placeholder="Buscar entre 271 novidades (ex: Neon, Hydrogen, Carbon, Argon, ADK)..." 
             class="w-full text-sm bg-[#0f172a] border border-[#334155] rounded-lg px-3 py-1.5 pl-8 text-[#f8fafc] placeholder-[#94a3b8] focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
           <svg class="w-4 h-4 absolute left-2.5 top-2.5 text-[#94a3b8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -64,18 +64,23 @@
         <div>
           <div class="flex items-center justify-between pb-2 border-b border-[#334155]">
             <span class="text-[11px] font-bold text-[#94a3b8] uppercase tracking-wider">
-              📅 Edições / Semanas (17)
+              📅 Edições / Semanas (18)
             </span>
             <button onclick="setWeekFilter('all')" class="text-[11px] text-blue-400 hover:underline">Ver todas</button>
           </div>
           <div class="mt-2.5 space-y-1 max-h-60 overflow-y-auto pr-1" id="weekFilters">
             <button onclick="setWeekFilter('all')" data-week-btn="all" class="week-btn w-full text-left px-2.5 py-1.5 text-xs rounded-lg bg-blue-600 text-white font-medium flex items-center justify-between transition">
               <span>Todas as Semanas</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-blue-700/80">258</span>
-            </button>            <button onclick="setWeekFilter('14-12-2026')" data-week-btn="14-12-2026" class="week-btn w-full text-left px-2.5 py-1.5 text-xs rounded-lg bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] flex items-center justify-between transition">
+              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-blue-700/80">271</span>
+            </button>            <button onclick="setWeekFilter('18-12-2026')" data-week-btn="18-12-2026" class="week-btn w-full text-left px-2.5 py-1.5 text-xs rounded-lg bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] flex items-center justify-between transition">
               <span class="flex items-center gap-1.5">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                Semana 14/12/2026 <span class="text-[10px] text-emerald-400 font-semibold">(Atual)</span>
+                Semana 18/12/2026 <span class="text-[10px] text-emerald-400 font-semibold">(Atual)</span>
+              </span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-[#1e293b] text-slate-300 border border-[#334155] font-semibold">13</span>
+            </button>            <button onclick="setWeekFilter('14-12-2026')" data-week-btn="14-12-2026" class="week-btn w-full text-left px-2.5 py-1.5 text-xs rounded-lg bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] flex items-center justify-between transition">
+              <span class="flex items-center gap-1.5">
+                Semana 14/12/2026
               </span>
               <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-[#1e293b] text-slate-300 border border-[#334155] font-semibold">11</span>
             </button>            <button onclick="setWeekFilter('08-12-2026')" data-week-btn="08-12-2026" class="week-btn w-full text-left px-2.5 py-1.5 text-xs rounded-lg bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] flex items-center justify-between transition">
@@ -167,10 +172,10 @@
             🏷️ Categorias
           </span>
           <div class="flex flex-wrap gap-1.5" id="categoryFilters">
-            <button onclick="setCategoryFilter('all')" data-cat-btn="all" class="category-btn px-2.5 py-1 text-xs rounded-md bg-blue-600 text-white font-medium transition">Todas (258)</button>
-            <button onclick="setCategoryFilter('modelos')" data-cat-btn="modelos" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🧠 Modelos (78)</button>
-            <button onclick="setCategoryFilter('agentes')" data-cat-btn="agentes" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🛠️ Agentes & Infra (82)</button>
-            <button onclick="setCategoryFilter('seguranca')" data-cat-btn="seguranca" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🛡️ Segurança (21)</button>
+            <button onclick="setCategoryFilter('all')" data-cat-btn="all" class="category-btn px-2.5 py-1 text-xs rounded-md bg-blue-600 text-white font-medium transition">Todas (271)</button>
+            <button onclick="setCategoryFilter('modelos')" data-cat-btn="modelos" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🧠 Modelos (83)</button>
+            <button onclick="setCategoryFilter('agentes')" data-cat-btn="agentes" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🛠️ Agentes & Infra (88)</button>
+            <button onclick="setCategoryFilter('seguranca')" data-cat-btn="seguranca" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">🛡️ Segurança (23)</button>
             <button onclick="setCategoryFilter('app')" data-cat-btn="app" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">📱 App & Conectores (61)</button>
             <button onclick="setCategoryFilter('finops')" data-cat-btn="finops" class="category-btn px-2.5 py-1 text-xs rounded-md bg-[#0f172a] border border-[#334155] text-[#94a3b8] hover:text-[#f8fafc] transition">⚙️ FinOps & Gestão (16)</button>
           </div>
@@ -182,7 +187,7 @@
             ⚡ Pular para Edição
           </label>
           <select id="weekSelect" onchange="setWeekFilter(this.value)" class="w-full text-xs bg-[#0f172a] border border-[#334155] rounded-lg px-2.5 py-1.5 text-[#f8fafc] focus:outline-none focus:ring-1 focus:ring-blue-500">
-            <option value="all">Todas as Semanas (258 novidades)</option>            <option value="14-12-2026">Semana 14/12/2026 (11 itens)</option>            <option value="08-12-2026">Semana 08/12/2026 (16 itens)</option>            <option value="30-11-2026">Semana 30/11/2026 (6 itens)</option>            <option value="21-11-2026">Semana 21/11/2026 (34 itens)</option>            <option value="09-11-2026">Semana 09/11/2026 (19 itens)</option>            <option value="02-11-2026">Semana 02/11/2026 (13 itens)</option>            <option value="26-10-2026">Semana 26/10/2026 (12 itens)</option>            <option value="19-10-2026">Semana 19/10/2026 (11 itens)</option>            <option value="12-10-2026">Semana 12/10/2026 (9 itens)</option>            <option value="04-10-2026">Semana 04/10/2026 (15 itens)</option>            <option value="22-09-2026">Semana 22/09/2026 (14 itens)</option>            <option value="13-09-2026">Semana 13/09/2026 (21 itens)</option>            <option value="18-08-2026">Semana 18/08/2026 (13 itens)</option>            <option value="08-08-2026">Semana 08/08/2026 (15 itens)</option>            <option value="01-08-2026">Semana 01/08/2026 (16 itens)</option>            <option value="20-07-2026">Semana 20/07/2026 (11 itens)</option>            <option value="01-07-2026">Semana 01/07/2026 (22 itens)</option>          </select>
+            <option value="all">Todas as Semanas (271 novidades)</option>            <option value="18-12-2026">Semana 18/12/2026 (13 itens)</option>            <option value="14-12-2026">Semana 14/12/2026 (11 itens)</option>            <option value="08-12-2026">Semana 08/12/2026 (16 itens)</option>            <option value="30-11-2026">Semana 30/11/2026 (6 itens)</option>            <option value="21-11-2026">Semana 21/11/2026 (34 itens)</option>            <option value="09-11-2026">Semana 09/11/2026 (19 itens)</option>            <option value="02-11-2026">Semana 02/11/2026 (13 itens)</option>            <option value="26-10-2026">Semana 26/10/2026 (12 itens)</option>            <option value="19-10-2026">Semana 19/10/2026 (11 itens)</option>            <option value="12-10-2026">Semana 12/10/2026 (9 itens)</option>            <option value="04-10-2026">Semana 04/10/2026 (15 itens)</option>            <option value="22-09-2026">Semana 22/09/2026 (14 itens)</option>            <option value="13-09-2026">Semana 13/09/2026 (21 itens)</option>            <option value="18-08-2026">Semana 18/08/2026 (13 itens)</option>            <option value="08-08-2026">Semana 08/08/2026 (15 itens)</option>            <option value="01-08-2026">Semana 01/08/2026 (16 itens)</option>            <option value="20-07-2026">Semana 20/07/2026 (11 itens)</option>            <option value="01-07-2026">Semana 01/07/2026 (22 itens)</option>          </select>
         </div>
 
       </div>
@@ -197,14 +202,14 @@
           <div class="flex items-center gap-2 flex-wrap">
             <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center gap-1.5">
               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-              17 Edições Consolidadas
+              18 Edições Consolidadas
             </span>
             <span class="px-2.5 py-1 rounded-full text-xs font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20">
               Google Cloud AI Newsletter
             </span>
           </div>
           <span class="text-xs text-[#94a3b8]" id="dateRangeLabel">
-            Julho a Dezembro de 2026 • Atualizado em 14/12/2026
+            Julho a Dezembro de 2026 • Atualizado em 18/12/2026
           </span>
         </div>
 
@@ -219,19 +224,19 @@
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6 pt-5 border-t border-[#334155]">
           <div class="p-3 bg-[#0f172a] rounded-xl border border-[#334155]">
             <div class="text-xs text-[#94a3b8]">Total de Atualizações</div>
-            <div class="text-xl font-bold text-blue-400 mt-0.5" id="kpiTotal">258 itens</div>
+            <div class="text-xl font-bold text-blue-400 mt-0.5" id="kpiTotal">271 itens</div>
           </div>
           <div class="p-3 bg-[#0f172a] rounded-xl border border-[#334155]">
             <div class="text-xs text-[#94a3b8]">Disponibilidade Geral (GA)</div>
-            <div class="text-xl font-bold text-emerald-400 mt-0.5" id="kpiGA">120 itens</div>
+            <div class="text-xl font-bold text-emerald-400 mt-0.5" id="kpiGA">124 itens</div>
           </div>
           <div class="p-3 bg-[#0f172a] rounded-xl border border-[#334155]">
             <div class="text-xs text-[#94a3b8]">Modelos de IA</div>
-            <div class="text-xl font-bold text-purple-400 mt-0.5" id="kpiFrontier">78 modelos</div>
+            <div class="text-xl font-bold text-purple-400 mt-0.5" id="kpiFrontier">83 modelos</div>
           </div>
           <div class="p-3 bg-[#0f172a] rounded-xl border border-[#334155]">
             <div class="text-xs text-[#94a3b8]">Edições Publicadas</div>
-            <div class="text-xl font-bold text-amber-400 mt-0.5" id="kpiAgentes">17 semanas</div>
+            <div class="text-xl font-bold text-amber-400 mt-0.5" id="kpiAgentes">18 semanas</div>
           </div>
         </div>
       </section>
@@ -241,7 +246,7 @@
         <div class="flex items-center gap-2 flex-wrap">
           <span>Exibindo:</span>
           <span id="activeFilterBadge" class="font-semibold text-[#f8fafc]">Todas as semanas e categorias</span>
-          <span class="text-xs px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 font-medium" id="resultsCount">258 novidades</span>
+          <span class="text-xs px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 font-medium" id="resultsCount">271 novidades</span>
         </div>
         <button id="clearFiltersBtn" onclick="resetFilters()" class="text-xs text-blue-400 hover:underline hidden">
           Limpar filtros
@@ -249,6 +254,447 @@
       </div>
 
       <!-- SEÇÕES POR SEMANA / EDIÇÃO -->
+      <!-- ========================================== -->
+      <!-- BLOCO DA SEMANA 18/12/2026 -->
+      <!-- ========================================== -->
+      <section id="secao-18-12-2026" class="week-section space-y-6 pt-2" data-week-section="18-12-2026">
+        <div class="flex flex-wrap items-center justify-between border-b border-[#334155] pb-3 gap-2">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h2 class="text-xl sm:text-2xl font-bold text-[#f8fafc] flex items-center gap-2">
+                <span>🗓️</span> Semana 18/12/2026
+              </h2>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">Edição Mais Recente</span>
+            </div>
+            <p class="text-xs sm:text-sm text-[#94a3b8] mt-1">
+              13 novidades registradas • Arquivo fonte: <code>novidades_google_ai_18-12-2026.md</code>
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-4">          <!-- Card: Gemini Helium em Disponibilidade Geral para Cargas de Alta Volumetria e Subagentes (GA) -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="modelos">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Gemini Helium em Disponibilidade Geral para Cargas de Alta Volumetria e Subagentes (GA)</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-400 border-emerald-500/30 border">GA</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🧠 Modelos de IA</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Lançamento oficial em Disponibilidade Geral (<strong class="font-semibold text-slate-100">GA</strong>) do <strong class="font-semibold text-slate-100">Gemini Helium</strong> (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-helium</code>) na Gemini Platform API e no Google Antigravity, projetado para fluxos corporativos de alta frequência, execução paralela de subagentes (<em class="italic text-slate-300">parallel subagents</em>), automação multietapas e engenharia de software ágil. Na configuração padrão de raciocínio, iguala o patamar de inteligência do Gemini Hydrogen consumindo <strong class="font-semibold text-slate-100">mais de 40% menos tokens de saída</strong>, reduz custos estimados de codificação em tempo real em <strong class="font-semibold text-slate-100">20% a 30%</strong> (em nível <em class="italic text-slate-300">medium</em>) e conclui turnos de desenvolvimento até <strong class="font-semibold text-slate-100">2x mais rápido</strong> (em nível <em class="italic text-slate-300">xhigh</em>, com 40% menos reversões ou cancelamentos por desenvolvedores). Alcança pontuação <strong class="font-semibold text-slate-100">55 no Artificial Analysis Intelligence Index v5.1</strong> (acima dos 50 do Hydrogen), lidera sua categoria no <strong class="font-semibold text-slate-100">Zapier AutomationBench v1.5 (52,0%)</strong>, atinge <strong class="font-semibold text-slate-100">74,3% no Agents' Last Exam</strong>, avança quase 30 pontos em precisão de contexto longo no <strong class="font-semibold text-slate-100">GraphWalks de 256K–1M tokens (86,8% vs. 58,5%)</strong> e ocupa o <strong class="font-semibold text-slate-100">4º lugar geral no AA-Briefcase (1.753 Elo, +190 sobre o Hydrogen)</strong>. Reintroduz o nível de raciocínio <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">minimal</code> via API para roteamento sensível à latência, oferece janela de contexto de <strong class="font-semibold text-slate-100">1 milhão de tokens (1M)</strong>, lidera sua classe em proteção contra injeção indireta de prompt (<strong class="font-semibold text-slate-100">1,3% ASR@15 no Gray Swan IPI v2.0</strong>) e mantém precificação de <strong class="font-semibold text-slate-100">US$ 1,50 por 1M tokens de entrada</strong> e <strong class="font-semibold text-slate-100">US$ 7,50 por 1M tokens de saída</strong> no endpoint global (+10% em endpoints regionais US).
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Entrega inteligência de ponta com custo por tarefa significativamente menor e metade da latência mediana, sendo o modelo ideal para operar enxames de subagentes paralelos em conjunto com modelos de planejamento profundo como o Gemini Neon.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Blog: Introducing Gemini Helium</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/helium" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Oficial Gemini Helium</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes Agent Platform</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Gemini Titanium e Fairwind Beacon para Defesa Cibernética de Fronteira -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="modelos">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Gemini Titanium e Fairwind Beacon para Defesa Cibernética de Fronteira</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-purple-500/20 text-purple-300 border-purple-500/30 border">Preview / Fairwind</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🧠 Modelos de IA</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Apresentação oficial do <strong class="font-semibold text-slate-100">Gemini Titanium</strong>, modelo especializado em cibersegurança defensiva de fronteira, disponibilizado através do nível governado <strong class="font-semibold text-slate-100">Fairwind Beacon</strong> (destinado a operadores de infraestrutura crítica, órgãos governamentais e parceiros autorizados de segurança, além de acesso via API no Gemini for Business e integração ao agente <strong class="font-semibold text-slate-100">CodeMender</strong>). Projetado para 7 pilares (descoberta de vulnerabilidades, validação via exploração, <em class="italic text-slate-300">pentesting</em>, geração de patches, engenharia reversa de malware, operações de SOC/SecOps e <em class="italic text-slate-300">AI red teaming</em>), atinge <strong class="font-semibold text-slate-100">92,2% pass@1 no SEC-bench Pro</strong> (encontrando 5x mais vulnerabilidades verificadas que modelos concorrentes na base C++ do Chromium, incluindo 140 falhas inéditas, e gerando patches superiores em mais de 97% dos casos), <strong class="font-semibold text-slate-100">99,2% no SRE-Bench</strong> em engenharia reversa (reconstruindo 99,05% de binários byte a byte em avaliações da Mandiant) e lidera o <strong class="font-semibold text-slate-100">PostExploitBench</strong> com 40% menos chamadas de ferramentas que o Gemini 4 Neon. Em testes práticos de 48h com pesquisadores externos, identificou mais de <strong class="font-semibold text-slate-100">100 vulnerabilidades zero-day</strong> em sistemas críticos; integrado ao <em class="italic text-slate-300">Red Agent</em> da Wiz, encadeou um bypass completo em 15 minutos onde 370 horas-agente anteriores não haviam encontrado falhas. Apresenta resistência recorde a ataques de injeção indireta (<strong class="font-semibold text-slate-100">0,0% no Gray Swan IPI v1.0</strong> e <strong class="font-semibold text-slate-100">0,3% ASR@15 no v2.0</strong>), com precificação na API de <strong class="font-semibold text-slate-100">US$ 6,00 por 1M tokens de entrada</strong> e <strong class="font-semibold text-slate-100">US$ 30,00 por 1M tokens de saída</strong>.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Eleva a capacidade de equipes de AppSec, SOC e instituições financeiras para descobrir, validar e corrigir falhas críticas de software e testar a resiliência de agentes de IA na velocidade de máquina antes que ameaças automatizadas as explorem.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Blog: Introducing Gemini Titanium</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Gemini Decision 2 e Decisions API para Decisões Multimodais com Zero Tokens de Saída (Preview) -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="modelos">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Gemini Decision 2 e Decisions API para Decisões Multimodais com Zero Tokens de Saída (Preview)</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-cyan-500/20 text-cyan-300 border-cyan-500/30 border">Preview</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🧠 Modelos de IA</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Lançamento em Preview na Gemini Enterprise Agent Platform (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">global</code>, <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">us</code> e <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">eu</code>) da <strong class="font-semibold text-slate-100">Decisions API</strong> e do modelo <strong class="font-semibold text-slate-100">Gemini Decision 2</strong> (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-decision-2</code>). Diferente de modelos generativos que produzem texto token a token, a interface avalia em passagem única (<em class="italic text-slate-300">single-pass prefill</em>) de <strong class="font-semibold text-slate-100">1 a 1.000 perguntas estruturadas</strong> — do tipo sim/não (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">noul</code>), múltipla escolha (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">choice</code> com até 255 opções) e pontuação por rubrica (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">score</code>) — contra uma entrada multimodal compartilhada (texto, imagem, áudio, vídeo e PDFs de até 256K tokens), retornando probabilidades calibradas e níveis de confiança em <strong class="font-semibold text-slate-100">120 a 170 ms</strong> com <strong class="font-semibold text-slate-100">zero tokens de saída gerados (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">0 output tokens</code>)</strong>. Lidera o <em class="italic text-slate-300">Artificial Analysis Decision Index</em> com pontuação de <strong class="font-semibold text-slate-100">79</strong> (+13 pontos sobre a geração anterior), mantendo preço fixo de <strong class="font-semibold text-slate-100">US$ 0,10 por 1M tokens de entrada</strong> (a entrada é cobrada uma única vez por requisição, independentemente da quantidade de perguntas avaliadas) e <strong class="font-semibold text-slate-100">US$ 0,00 para saída</strong>. Conta com suporte a VPC Service Controls, Cloud Audit Logs e Google Gen AI SDK (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">v3.2.0+</code>).
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Elimina custos variáveis de tokens de saída e raciocínio e reduz a latência ao mínimo em triagem documental massiva (ex.: auditoria de 100 contratos PDF em menos de 1 segundo), roteamento de chamadas de áudio direto sem etapa prévia de transcrição (<em class="italic text-slate-300">Speech-to-Text</em>), moderação e <em class="italic text-slate-300">guardrails</em> de agentes em larga escala.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Oficial Decisions API</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Blog: Gemini Decision 2</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_15_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes Agent Platform</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Gemini Embedding 2 com Provisioned Throughput (GA), Gemini 4 Live Translate, Gemini Omni 1.2 Flash e Robotics ER 2 Streaming -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="modelos">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Gemini Embedding 2 com Provisioned Throughput (GA), Gemini 4 Live Translate, Gemini Omni 1.2 Flash e Robotics ER 2 Streaming</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-400 border-emerald-500/30 border">GA</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🧠 Modelos de IA</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Expansão do portfólio de modelos especializados na Gemini Platform: (1) <strong class="font-semibold text-slate-100">Provisioned Throughput para Gemini Embedding 2 em GA (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-embedding-2</code>):</strong> capacidade provisionada com SLA oficial agora disponível nas multi-regiões <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">us</code> e <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">eu</code> para <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-embedding-2</code> (e em 5 regiões para <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-embedding-001</code>) nas APIs <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">embedContent</code> e <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">batchEmbedContents</code>; (2) <strong class="font-semibold text-slate-100">Gemini 4 Live Translate (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-4-live-translate</code>):</strong> modelo dedicado à tradução bidirecional de fala em tempo real com baixa latência e preservação de contexto na Gemini Live API; (3) <strong class="font-semibold text-slate-100">Gemini Omni 1.2 Flash (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-omni-1.2-flash</code>):</strong> nova geração da linha Omni Flash para processamento multimodal unificado; e (4) <strong class="font-semibold text-slate-100">Gemini Robotics ER 2 Streaming (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">gemini-robotics-er-2-streaming-preview</code>):</strong> disponível em Preview na Gemini Live API (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">global</code>), permitindo que sistemas robóticos e de automação física transmitam vídeo de câmeras, áudio e texto em sessão contínua para controle e <em class="italic text-slate-300">function calling</em> espacial em tempo real.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Garante vazão previsível com SLA para indexação vetorial massiva em produção (Embedding 2), habilita tradução simultânea corporativa e estende a inteligência multimodal em tempo real para automação física.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_11_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: Embedding 2 PT GA (11/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/4-live-translate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Gemini 4 Live Translate</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/gemini/omni-1-2-flash" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Gemini Omni 1.2 Flash</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_08_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: Robotics ER 2 Streaming (08/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Novos Modelos de Parceiros no Model Garden (MaaS): Meta Muse Ember 1.1, Anthropic Claude Fable 5.2 e xAI Grok 4.20 -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="modelos">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Novos Modelos de Parceiros no Model Garden (MaaS): Meta Muse Ember 1.1, Anthropic Claude Fable 5.2 e xAI Grok 4.20</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🧠 Modelos de IA</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Ampliação do catálogo de modelos gerenciados (<em class="italic text-slate-300">Model-as-a-Service — MaaS</em>) na Gemini Platform sob governança e faturamento unificado do Google Cloud: (1) <strong class="font-semibold text-slate-100">Meta Muse Ember 1.1 (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">meta/muse-ember-1.1</code> em Preview):</strong> modelo eficiente de raciocínio multilíngue multimodal (texto e imagem) no endpoint <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">global</code> via Responses API compatível com OpenAI, com janela de <strong class="font-semibold text-slate-100">1 milhão de tokens (1M)</strong>, até <strong class="font-semibold text-slate-100">524.288 tokens de saída</strong>, <em class="italic text-slate-300">function calling</em>, <em class="italic text-slate-300">structured output</em> e nível de esforço <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">max</code> por padrão; (2) <strong class="font-semibold text-slate-100">Anthropic Claude Fable 5.2 (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">claude-fable-5-2</code>):</strong> novo modelo de fronteira da família Claude Fable disponível na plataforma ao lado das linhas Opus 5.5, Sonnet 5.5 e Haiku 5.5; e (3) <strong class="font-semibold text-slate-100">xAI Grok 4.20 (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">grok-4-20</code>):</strong> nova versão adicionada à linha Grok na plataforma com suporte a raciocínio, <em class="italic text-slate-300">function calling</em> e <em class="italic text-slate-300">structured outputs</em>.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Oferece aos clientes corporativos acesso imediato às últimas gerações da Meta, Anthropic e xAI em uma arquitetura multimodelo unificada, mantendo proteção por VPC Service Controls e faturamento local em BRL sem imposto de importação.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/partner-models/meta/muse-ember-1-1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Meta Muse Ember 1.1</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/fable-5-2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação Claude Fable 5.2</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini/platform/models/partner-models/grok/grok-4-20" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Documentação xAI Grok 4.20</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: GKE Agent Substrate e Pilha Open-Source env-rl: 1 Milhão de Sandboxes de RL em 28 Segundos -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="agentes">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">GKE Agent Substrate e Pilha Open-Source env-rl: 1 Milhão de Sandboxes de RL em 28 Segundos</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-teal-500/20 text-teal-300 border-teal-500/30 border">Open Source</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Expansão da arquitetura <strong class="font-semibold text-slate-100">Agent Substrate no Google Kubernetes Engine (GKE)</strong> combinada à pilha open-source <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">env-rl</code> para treinamento e pós-treinamento de agentes autônomos via Aprendizado por Reforço (<em class="italic text-slate-300">Reinforcement Learning — RL</em>). A solução atingiu a marca de <strong class="font-semibold text-slate-100">1 milhão de sandboxes isoladas concorrentes iniciadas em menos de 28 segundos</strong> com zero falhas em um único cluster GKE (1,9x mais rápido que benchmarks equivalentes do mercado). Suporta streaming de até 55 TB em imagens de contêineres multitarefa, ramificação de trajetórias (<em class="italic text-slate-300">trajectory branching</em>) e isolamento durável com replay determinístico de etapas.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Resolve o gargalo de provisionamento de ambientes isolados em pós-treinamento de modelos e avaliação massiva de agentes, mantendo frotas de GPUs e TPUs constantemente ocupadas dentro da própria VPC do cliente.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Cloud Blog: 1M RL Sandboxes on GKE</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Modo Dry Run Individual para Políticas Semânticas e Data Residency na Página de Segurança (GA) -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="seguranca">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Modo Dry Run Individual para Políticas Semânticas e Data Residency na Página de Segurança (GA)</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-400 border-emerald-500/30 border">GA</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛡️ Segurança & Governança</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Duas novas capacidades de governança na Gemini Enterprise Agent Platform: (1) <strong class="font-semibold text-slate-100">Dry Run Individual de Política Semântica (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">dryRun: true</code>):</strong> permite colocar uma única regra nova ou editada em modo de simulação no Console ou REST API, avaliando o tráfego real e registrando o veredito simulado (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">sgpDryRunPolicyEvaluation: true</code>) nos logs sem bloquear a ação do agente, enquanto todas as demais políticas seguem ativas; e (2) <strong class="font-semibold text-slate-100">Data Residency na Página de Segurança (GA):</strong> suporte geral à página de Segurança no console jurisdicional dos Estados Unidos (US), integrando descobertas do Security Command Center, postura de risco de IA e monitoramento de ameaças de agentes.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Permite calibrar novos <em class="italic text-slate-300">guardrails</em> semânticos em produção sem risco de falsos positivos interromperem operações críticas, atendendo simultaneamente a requisitos estritos de soberania e residência de dados.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_16_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: Dry Run Policy (16/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_17_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: Security Data Residency (17/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: CodeMender v0.28.0 e Atualizações de Segurança no Agent Gateway Cross-Cloud -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="seguranca">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">CodeMender v0.28.0 e Atualizações de Segurança no Agent Gateway Cross-Cloud</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛡️ Segurança & Governança</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Lançamento da versão <strong class="font-semibold text-slate-100">v0.28.0</strong> do agente autônomo de segurança de código <strong class="font-semibold text-slate-100">CodeMender</strong>, introduzindo um novo painel interativo em HTML no comando <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">cm report</code> com filtros avançados, agrupamento por execução, atribuição por projeto (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">--project</code>) e corte temporal (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">--first-seen-since</code>), além de flags de exclusão na ingestão (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">--exclude</code>, <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">--ignore-file</code>, <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">--use-cmignore</code>) e reforço no isolamento de sandboxes. Adicionalmente, o <strong class="font-semibold text-slate-100">Agent Gateway for Cross-Cloud (v0.1.3-preview)</strong> recebeu atualizações de segurança corrigindo 14 CVEs em pacotes de sistema (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">glibc</code> e Go <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">1.27.5</code>).
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Acelera a governança de vulnerabilidades em esteiras corporativas de CI/CD com visibilidade executiva e mantém o perímetro de agentes híbridos/multicloud blindado.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_14_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: CodeMender v0.28.0 (14/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+                <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_16_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes: Agent Gateway (16/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Otimização de Aprendizado por Reforço (RL) no GKE: Aceleração de 2,7x nas Mesmas GPUs H100 -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="agentes">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Otimização de Aprendizado por Reforço (RL) no GKE: Aceleração de 2,7x nas Mesmas GPUs H100</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Engenharia conjunta entre Google Cloud e Snap demonstrou uma aceleração de <strong class="font-semibold text-slate-100">2,68x no tempo por etapa de treinamento de Aprendizado por Reforço (RL)</strong> (reduzindo o ciclo de 500 etapas de 7,4 horas para 2,8 horas, com <strong class="font-semibold text-slate-100">63% menos GPU-horas</strong>) utilizando exatamente os mesmos nós de 8 GPUs NVIDIA H100 (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">a3-megagpu-8g</code>) no <strong class="font-semibold text-slate-100">Google Kubernetes Engine (GKE)</strong>. O ganho foi obtido combinando compartilhamento de computação de prefixo de entrada (<em class="italic text-slate-300">PrefixGrouper</em> no framework open-source <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">veRL</code> com GRPO, acelerando a fase de treino em 5,1x) e isolamento de agendamento de CPUs no pod coordenador do Ray (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">num-cpus: 0</code>, cortando o tempo de geração pela metade).
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Comprova como otimizações de orquestração no GKE destravam eficiência financeira imediata em cargas de treinamento e ajuste fino de modelos (RL/GRPO) sem necessidade de provisionar GPUs adicionais.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Cloud Blog: 2.7x Faster RL on GKE</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Modelo Semântico Unificado (BigQuery + Looker) para Insights e Ações Transacionais de Agentes -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="agentes">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Modelo Semântico Unificado (BigQuery + Looker) para Insights e Ações Transacionais de Agentes</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Nova arquitetura corporativa que unifica o <strong class="font-semibold text-slate-100">BigQuery</strong> e a camada semântica governada do <strong class="font-semibold text-slate-100">Looker</strong> para conectar insights analíticos à execução segura de ações por agentes de IA. Além de fornecer definições únicas de métricas de negócio e controle de acesso granular, a camada semântica permite simular e validar o impacto financeiro e operacional de uma ação antes de sua confirmação (<em class="italic text-slate-300">pre-execution impact check</em>) — evitando que chamadas de API aparentemente válidas (como alterações de preços, rebalanceamento de estoques ou estornos em lote) violem margens, orçamentos ou cláusulas contratuais.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Supera o principal obstáculo para agentes autônomos em operações críticas: a transição segura de respostas analíticas para ações transacionais auditáveis e reversíveis em ERPs e CRMs.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Cloud Blog: One Semantic Model</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Agentes Geoespaciais no BigQuery com ADK Skills e Google Maps Platform -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="agentes">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Agentes Geoespaciais no BigQuery com ADK Skills e Google Maps Platform</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Publicação de arquitetura e conjunto de <strong class="font-semibold text-slate-100">Skills para o Agent Development Kit (ADK)</strong> voltados à construção de agentes geoespaciais corporativos no Google Cloud. A solução conecta agentes Gemini diretamente aos datasets analíticos do <strong class="font-semibold text-slate-100">Google Maps Platform no BigQuery</strong> (<em class="italic text-slate-300">Places Insights</em>, <em class="italic text-slate-300">Roads Management Insights</em> e <em class="italic text-slate-300">Street View Insights</em>) utilizando funções espaciais nativas em GoogleSQL e indexação hierárquica H3, eliminando erros de geração de consultas espaciais complexas.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Permite que empresas de varejo, logística, telecomunicações e setor financeiro automatizem análises de expansão de rede, avaliação de risco imobiliário e roteirização diretamente sobre dados geográficos governados no BigQuery.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Google Cloud Blog: Geospatial AI Agents with ADK</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Gemini Notebook for Business: Customizações de Formato para Áudio, Vídeo, Slides e Relatórios Interativos -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="app">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Gemini Notebook for Business: Customizações de Formato para Áudio, Vídeo, Slides e Relatórios Interativos</h3>
+                
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">📱 Gemini Enterprise App & Conectores</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Disponibilização de novos controles de formato e personalização no Studio do <strong class="font-semibold text-slate-100">Gemini Notebook for Business</strong> (<code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">global</code>, <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">us</code> e <code class="bg-slate-900 px-1.5 py-0.5 rounded text-xs text-blue-300 font-mono border border-slate-800">eu</code>): (1) <strong class="font-semibold text-slate-100">Audio Overviews:</strong> seleção entre os estilos <em class="italic text-slate-300">Deep Dive</em>, <em class="italic text-slate-300">Brief</em>, <em class="italic text-slate-300">Critique</em> e <em class="italic text-slate-300">Debate</em>; (2) <strong class="font-semibold text-slate-100">Video Overviews:</strong> escolha entre formatos <em class="italic text-slate-300">Cinematic</em>, <em class="italic text-slate-300">Short</em> e <em class="italic text-slate-300">Explainer</em> com estilos visuais (<em class="italic text-slate-300">Whiteboard</em>, <em class="italic text-slate-300">Anime</em> ou <em class="italic text-slate-300">Watercolor</em>), idioma e fontes específicas; (3) <strong class="font-semibold text-slate-100">Apresentações e Infográficos:</strong> geração nos formatos <em class="italic text-slate-300">Detailed Deck</em> ou <em class="italic text-slate-300">Presenter Slides</em> com controle de extensão e idioma; e (4) <strong class="font-semibold text-slate-100">Relatórios Interativos, Flashcards e Quizzes:</strong> opção de relatórios <em class="italic text-slate-300">Interactive</em> (incorporando infográficos e áudios diretamente no documento) ou baseados em templates customizados.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Transforma repositórios documentais densos em materiais executivos prontos para apresentação, treinamento de equipes e síntese de comitês no formato e idioma adequados a cada público.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_08_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes do Gemini Enterprise (08/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>          <!-- Card: Conector Wrike Data Store em Disponibilidade Geral e Novos Conectores de Ação (GA / Preview) -->
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="18-12-2026" data-category="app">
+            <div class="flex flex-wrap items-start justify-between gap-2">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-[#f8fafc]">Conector Wrike Data Store em Disponibilidade Geral e Novos Conectores de Ação (GA / Preview)</h3>
+                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-cyan-500/20 text-cyan-300 border-cyan-500/30 border">GA / Preview</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 18/12/2026</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">📱 Gemini Enterprise App & Conectores</span>
+              </div>
+            </div>
+            
+            <div class="text-sm text-[#f8fafc] leading-relaxed">
+              Lançamento em Disponibilidade Geral (<strong class="font-semibold text-slate-100">GA</strong>) do conector gerenciado <strong class="font-semibold text-slate-100">Wrike</strong> no Gemini Enterprise, permitindo pesquisar espaços, pastas, projetos, tarefas e aprovações, além de executar ações em linguagem natural como criar projetos a partir de <em class="italic text-slate-300">blueprints</em>, atualizar tarefas, comentar em itens e submeter formulários de requisição. Adicionalmente, entrou em Public Preview o conector <strong class="font-semibold text-slate-100">Lovable</strong> (leitura e ações de remixagem e gestão de conhecimento em projetos) e novas ações transacionais para <strong class="font-semibold text-slate-100">Airtable</strong>, <strong class="font-semibold text-slate-100">Freshservice</strong>, <strong class="font-semibold text-slate-100">Zoho Desk</strong> e <strong class="font-semibold text-slate-100">Zoho Projects</strong>.
+            </div>
+
+                        <div class="bg-blue-950/40 border border-blue-500/30 rounded-lg p-3.5 text-xs text-blue-200">
+              <strong class="font-semibold text-blue-300 flex items-center gap-1.5 mb-1">
+                💡 Por que isso importa:
+              </strong>
+              Expande a malha de execução direta de agentes sobre plataformas líderes de gestão de projetos, atendimento e desenvolvimento sem exigir integrações customizadas.
+            </div>
+
+            <div class="pt-2 flex items-center gap-2 flex-wrap">
+                <span class="text-xs text-[#94a3b8]">Links:</span>
+                <a href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_09_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <span>Release Notes do Gemini Enterprise (09/12/2026)</span>
+                <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+              </div>
+          </article>        </div>
+      </section>
       <!-- ========================================== -->
       <!-- BLOCO DA SEMANA 14/12/2026 -->
       <!-- ========================================== -->
@@ -259,7 +705,6 @@
               <h2 class="text-xl sm:text-2xl font-bold text-[#f8fafc] flex items-center gap-2">
                 <span>🗓️</span> Semana 14/12/2026
               </h2>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">Edição Mais Recente</span>
             </div>
             <p class="text-xs sm:text-sm text-[#94a3b8] mt-1">
               11 novidades registradas • Arquivo fonte: <code>novidades_google_ai_14-12-2026.md</code>
@@ -585,7 +1030,7 @@
 
             <div class="pt-2 flex items-center gap-2 flex-wrap">
                 <span class="text-xs text-[#94a3b8]">Links:</span>
-                <a href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_08_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
+                <a href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes#December_14_2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-blue-400 hover:text-blue-300 hover:underline">
                 <span>Release Notes do Gemini Enterprise</span>
                 <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
             </a>
@@ -2228,13 +2673,13 @@
             </a>
               </div>
           </article>          <!-- Card: Conectores do Data Cloud no Gemini Enterprise (BigQuery e AlloyDB) em Preview -->
-          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="21-11-2026" data-category="app">
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="21-11-2026" data-category="agentes">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <div class="flex items-center gap-2 flex-wrap">
                 <h3 class="text-base font-bold text-[#f8fafc]">Conectores do Data Cloud no Gemini Enterprise (BigQuery e AlloyDB) em Preview</h3>
                 <span class="px-2 py-0.5 rounded text-xs font-semibold bg-cyan-500/20 text-cyan-300 border-cyan-500/30 border">Preview</span>
                 <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 21/11/2026</span>
-                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">📱 Gemini Enterprise App & Conectores</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
               </div>
             </div>
             
@@ -3726,13 +4171,13 @@
             </a>
               </div>
           </article>          <!-- Card: BigQuery Conversational Analytics no Gemini Enterprise (GA) -->
-          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="26-10-2026" data-category="app">
+          <article class="wiki-card bg-[#1e293b] border border-[#334155] rounded-xl p-5 shadow-sm space-y-3" data-week="26-10-2026" data-category="agentes">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <div class="flex items-center gap-2 flex-wrap">
                 <h3 class="text-base font-bold text-[#f8fafc]">BigQuery Conversational Analytics no Gemini Enterprise (GA)</h3>
                 <span class="px-2 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-400 border-emerald-500/30 border">GA</span>
                 <span class="px-2 py-0.5 rounded text-xs font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20">Semana 26/10/2026</span>
-                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">📱 Gemini Enterprise App & Conectores</span>
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-slate-800 text-slate-300 border border-slate-700">🛠️ Plataforma de Agentes & Infra</span>
               </div>
             </div>
             
@@ -8398,6 +8843,7 @@
     const weekLabels = {
       'all': 'Todas as semanas'
     };
+    weekLabels['18-12-2026'] = 'Semana 18/12/2026';
     weekLabels['14-12-2026'] = 'Semana 14/12/2026';
     weekLabels['08-12-2026'] = 'Semana 08/12/2026';
     weekLabels['30-11-2026'] = 'Semana 30/11/2026';
